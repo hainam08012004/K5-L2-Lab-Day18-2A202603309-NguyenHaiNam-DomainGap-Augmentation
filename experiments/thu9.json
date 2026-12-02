@@ -1,0 +1,22 @@
+{
+  "note": "Giữ cấu hình tốt nhất thu8 (67.5 AP50, imgsz=640) và thêm dán vật thể offline lên tập thật (copies=1, apply_to='real', paste_car=3, paste_person=3, không đổi style) để tăng mật độ người và xe cỡ nhỏ trên nền ảnh thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 3,
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

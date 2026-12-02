@@ -1,0 +1,86 @@
+{
+  "name": "thu8",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ nguyên cấu hình tốt nhất thu4 (57.1 AP50) và tăng imgsz từ 480 lên 640 để giữ chi tiết không gian cho các xe và người đi bộ nhỏ ở xa.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 1468,
+  "labels": "34b2dbe7f072",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 14,
+        "fp": 11,
+        "ap50": 55.1,
+        "recall": 53.8,
+        "precision": 56.0
+      },
+      "car": {
+        "support": 107,
+        "tp": 73,
+        "fp": 13,
+        "ap50": 80.0,
+        "recall": 68.2,
+        "precision": 84.9
+      },
+      "all": {
+        "support": 133,
+        "tp": 87,
+        "fp": 24,
+        "ap50": 67.5,
+        "recall": 65.4,
+        "precision": 78.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

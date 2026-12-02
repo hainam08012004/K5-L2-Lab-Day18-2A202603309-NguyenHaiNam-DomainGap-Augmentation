@@ -1,0 +1,13 @@
+{
+  "note": "Giữ cấu hình thu2 (real=1, synth.count=100) nhưng lọc bỏ 260 ảnh CARLA bị xe buýt che, box nhỏ dưới gầm hoặc dính nắp capo qua synth.exclude.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 30 ảnh thật (real=1) với 200 ảnh mô phỏng chưa lọc để kiểm tra tác động lên AP50 ảnh thật.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

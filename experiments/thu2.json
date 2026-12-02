@@ -1,0 +1,10 @@
+{
+  "note": "Giảm số ảnh mô phỏng từ 200 xuống 100 để tăng tỉ lệ ảnh thật trong mỗi epoch (30/130) và kiểm tra AP50 trên ảnh thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

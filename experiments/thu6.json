@@ -1,0 +1,23 @@
+{
+  "note": "Quay lại nền thu4 (57.1 AP50) và bật augmentation nâng cao offline cho ảnh synth (style='fda' mượn phổ màu từ real_train, paste_car=4, paste_person=3) để thu hẹp domain gap và bổ sung mẫu nhỏ/vừa.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 4,
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

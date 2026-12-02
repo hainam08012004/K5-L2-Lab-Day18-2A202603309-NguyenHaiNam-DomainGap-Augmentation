@@ -1,0 +1,88 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ cấu hình thu4 và bật thêm augmentation nâng cao lúc train (mosaic=1.0, mixup=0.15) để tăng mật độ vật thể nhỏ và trộn kết cấu thật-mô phỏng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4,
+      "mosaic": 1.0,
+      "mixup": 0.15
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 8295,
+  "labels": "34b2dbe7f072",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 11,
+        "fp": 12,
+        "ap50": 29.8,
+        "recall": 42.3,
+        "precision": 47.8
+      },
+      "car": {
+        "support": 107,
+        "tp": 63,
+        "fp": 13,
+        "ap50": 68.8,
+        "recall": 58.9,
+        "precision": 82.9
+      },
+      "all": {
+        "support": 133,
+        "tp": 74,
+        "fp": 25,
+        "ap50": 49.3,
+        "recall": 55.6,
+        "precision": 74.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

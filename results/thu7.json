@@ -1,0 +1,88 @@
+{
+  "name": "thu7",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dùng nền augmentation đơn giản của thu4 nhưng cân bằng 50-50 giữa ảnh thật (real=3, 90 lượt) và 90 ảnh mô phỏng ban ngày sạch (night=0, lọc qua synth_exclude.txt).",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 804,
+  "labels": "34b2dbe7f072",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 10,
+        "fp": 12,
+        "ap50": 32.7,
+        "recall": 38.5,
+        "precision": 45.5
+      },
+      "car": {
+        "support": 107,
+        "tp": 65,
+        "fp": 15,
+        "ap50": 71.4,
+        "recall": 60.7,
+        "precision": 81.2
+      },
+      "all": {
+        "support": 133,
+        "tp": 75,
+        "fp": 27,
+        "ap50": 52.1,
+        "recall": 56.4,
+        "precision": 73.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 97.4,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 98.5,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

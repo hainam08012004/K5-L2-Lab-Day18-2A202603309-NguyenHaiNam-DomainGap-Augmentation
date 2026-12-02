@@ -1,0 +1,86 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ cấu hình thu2 (30 thật + 100 synth), bật thêm augmentation đơn giản (lật ngang, biến đổi màu HSV, dịch và thu phóng) để giảm overfitting trên 30 ảnh thật và thích nghi ánh sáng/kích thước.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 623,
+  "labels": "34b2dbe7f072",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 13,
+        "fp": 11,
+        "ap50": 42.2,
+        "recall": 50.0,
+        "precision": 54.2
+      },
+      "car": {
+        "support": 107,
+        "tp": 67,
+        "fp": 10,
+        "ap50": 71.9,
+        "recall": 62.6,
+        "precision": 87.0
+      },
+      "all": {
+        "support": 133,
+        "tp": 80,
+        "fp": 21,
+        "ap50": 57.1,
+        "recall": 60.2,
+        "precision": 79.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

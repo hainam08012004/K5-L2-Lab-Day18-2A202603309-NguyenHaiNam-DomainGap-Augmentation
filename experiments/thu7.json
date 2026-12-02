@@ -1,0 +1,21 @@
+{
+  "note": "Dùng nền augmentation đơn giản của thu4 nhưng cân bằng 50-50 giữa ảnh thật (real=3, 90 lượt) và 90 ảnh mô phỏng ban ngày sạch (night=0, lọc qua synth_exclude.txt).",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
